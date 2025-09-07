@@ -1,0 +1,13 @@
+langchain-core 
+langgraph>0.2.27
+langchain[groq]
+python-dotenv
+langchain-community
+wikipedia
+arxiv
+SpeechRecognition
+PyAudio
+playwright
+guardrails-ai
+# https://pypi.org/project/SpeechRecognition/
+# https://www.bing.com/videos/riverview/relatedvideo?q=to+open+my+microphone+in+laptop+using+python+code+&mid=76C2BDCF6DD805E8623F76C2BDCF6DD805E8623F&FORM=VIRE
