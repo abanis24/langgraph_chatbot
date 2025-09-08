@@ -1,1 +1,2 @@
 <!-- LANGGRAPH CHATBOT -->
+-- added .gitignore
